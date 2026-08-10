@@ -1,0 +1,6 @@
+{
+  "name": "VisionCraft",
+  "description": "AI Prompt-to-App Platform - Build, Brand, Preview, Publish, & Monetize Web & Mobile Apps",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
